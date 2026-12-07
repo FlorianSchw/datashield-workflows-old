@@ -34,6 +34,17 @@
   },
   {
     "package": "dsAnalysis",
+    "function_name": "initPlanPackages",
+    "architecture_type": "other",
+    "function_type": "other",
+    "title": "Writes the studies' DataSHIELD server packages into the analysis plan",
+    "description": "Asks the connected DataSHIELD servers which server packages they have, at which versions, and writes the `studies`, `packages` and `study-specific-packages` entries of the analysis plan (config/analysis-plan.yml) from the answer, so they don't have to be typed by hand.",
+    "category": "",
+    "status": "",
+    "test_file": true
+  },
+  {
+    "package": "dsAnalysis",
     "function_name": "initProject",
     "architecture_type": "other",
     "function_type": "other",
@@ -63,7 +74,7 @@
     "description": "Installs one or more DataSHIELD server-side packages, optionally with a matching client package, into the current renv project and registers them with the local DSLite setup.",
     "category": "",
     "status": "",
-    "test_file": false
+    "test_file": true
   },
   {
     "package": "dsAnalysis",
@@ -96,7 +107,7 @@
     "description": "Compares package versions installed locally with those available on the connected DataSHIELD servers, and installs any that are missing or outdated.",
     "category": "",
     "status": "",
-    "test_file": false
+    "test_file": true
   },
   {
     "package": "dsAnalysis",
